@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mama Mpendwa ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff5f5; /* Rangi laini ya upendo */
+            color: #4a4a4a;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff4d6d; /* Nyekundu laini ya maua */
+            color: white;
+            padding: 25px;
+            font-size: 24px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .mama-section {
+            padding: 35px 20px;
+            background-color: white;
+            max-width: 550px;
+            margin: 30px auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border: 3px solid #ffb3c1;
+        }
+
+        /* Boksi la Video ya Katuni/Picha ya Mama */
+        .video-box-container {
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            border-radius: 15px;
+            border: 4px solid #ff4d6d;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .video-box-container video {
+            width: 100%;
+            display: block;
+        }
+
+        .btn-love {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+            transition: 0.3s;
+            margin: 20px auto;
+        }
+
+        .btn-love:hover {
+            background-color: #c9184a;
+            transform: scale(1.05);
+        }
+
+        /* Ujumbe Maalum wa Hisia kwa Mama */
+        .mama-message {
+            font-family: 'Georgia', serif;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #5c5c5c;
+            font-style: italic;
+            padding: 20px;
+            background-color: #fff0f3;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 5px solid #ff4d6d;
+        }
+
+        footer {
+            color: #a3a3a3;
+            font-size: 14px;
+            margin-top: 40px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        💝 SURPRISE MAALUM KWA MAMA 💝
+    </header>
+
+    <section class="mama-section">
+        <p style="font-family: 'Georgia', serif; font-size: 32px; color: #ff4d6d; font-weight: bold; margin-top: 10px; margin-bottom: 5px;">Happy Birthday, Mama! 🎂</p>
+        <p style="font-size: 16px; color: #7a7a7a; margin-top: 0;">Kutoka kwa Mtoto wako Mpendwa</p>
+        
+        <div class="video-box-container">
+            <video id="mamaVideo" loop playsinline>
+                <source src="Black and Yellow Elegant Birthday Party Invitation.mp4" type="video/mp4">
+                Browser yako haisomi video.
+            </video>
+        </div>
+
+        <button class="btn-love" onclick="funguaZawadi()">❤️ Fungua Zawadi Hapa Mama ❤️</button>
+        
+        <div class="mama-message">
+            "Mama mpendwa, asante kwa upendo wako usio na mipaka, malezi mema, na maombi yako yanayonilinda kila siku. Katika siku hii yako ya kuzaliwa, nakuombea maisha marefu, afya njema na furaha tele. Wewe ndio nguzo yangu ya dhahabu. Nakupenda sana mama yangu! Happy Birthday!"
+        </div>
+
+        <p style="font-size: 24px;">🌹✨🥂✨🌹</p>
+    </section>
+
+    <footer>
+        <p>Imetengenezwa kwa Upendo na Centrix Digital</p>
+    </footer>
+
+    <audio id="mamaMusic" loop>
+        <source src="melodyloops-preview-touch-of-hope-2m30s.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function funguaZawadi() {
+            var audio = document.getElementById('mamaMusic');
+            var video = document.getElementById('mamaVideo');
+            var button = document.querySelector('.btn-love');
+            
+            if (video.paused) {
+                video.play();
+                audio.play();
+                button.innerHTML = "⏸️ Sitisha Muziki";
+                button.style.backgroundColor = "#5c5c5c";
+                button.style.boxShadow = "none";
+            } else {
+                video.pause();
+                audio.pause();
+                button.innerHTML = "❤️ Fungua Zawadi Hapa Mama ❤️";
+                button.style.backgroundColor = "#ff4d6d";
+                button.style.boxShadow = "0 4px 15px rgba(255, 77, 109, 0.4)";
+            }
+        }
+    </script>
+</body>
+</html>
